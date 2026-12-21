@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Online Book Store</h1>
+        <p>Discover your next favourite book</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to Our Bookstore</h2>
+            <p>Explore our collection of amazing books.</p>
+        </section>
+
+        <section id="books">
+            <h2>Our Books</h2>
+             
+            <div class="search-container">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search books by title or author..."
+    >
+    <button type="button" id="searchButton">Search</button>
+</div>
+
+<p id="searchMessage"></p>
+
+            <div class="book-container">
+
+                <article class="book" data-id="1">
+                    <img src="images/book1.png" alt="Java Programming">
+                    <h3 class="book-title">Java Programming</h3>
+                    <p class="book-author">Author: John Smith</p>
+                    <p class="book-price">Price: $25.00</p>
+                    <a class="book-link" href="book1.html">View Details</a>
+                </article>
+
+                <article class="book" data-id="2">
+                    <img src="images/book.png" alt="Web Development">
+                    <h3 class="book-title">Web Development</h3>
+                    <p class="book-author">Author: Mary Johnson</p>
+                    <p class="book-price">Price: $30.00</p>
+                    <a class="book-link" href="book2.html">View Details</a>
+                </article>
+
+                <article class="book" data-id="3">
+                    <img src="images/book.png" alt="Python for Beginners">
+                    <h3 class="book-title">Python for Beginners</h3>
+                    <p class="book-author">Author: David Brown</p>
+                    <p class="book-price">Price: $20.00</p>
+                    <a class="book-link" href="book3.html">View Details</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We make learning and reading easier by bringing books together in one place.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Online Book Store &copy; 2026</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
